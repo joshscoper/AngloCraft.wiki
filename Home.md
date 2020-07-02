@@ -4,4 +4,8 @@ The intended purpose of this wiki is to offer transparency into the core system 
 
 Each wiki page will have a reference note so that you the reader can locate where the source code is for that topic. 
 
+- AngloCraft Dev Team
 
+  Josh "JoshScoper" Larkin
+  
+  Ben Kinney
